@@ -65,4 +65,3 @@ Order placed: 3
 Order prepared: 2
 ```
 
-The barista threads run indefinitely, so the application continues until it is stopped manually.
